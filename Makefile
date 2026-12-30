@@ -117,7 +117,7 @@ GIT            ?= git
 
 PYTHON         ?= python
 
-UNIX2DOS       ?= -q
+UNIX2DOS       ?= unix2dos -q
 UNIX2DOS_FLAGS ?= $(shell [ -n $(UNIX2DOS) ] && $(UNIX2DOS) -q --version 2>/dev/null && echo "-q" || echo "")
 
 ################################################################
