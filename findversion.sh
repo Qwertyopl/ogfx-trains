@@ -103,6 +103,21 @@ if [ -d "$ROOT_DIR/.hg" ]; then
 		BRANCH=""
 		DISPLAY_VERSION="${TAG}"
 	fi
+elif [ -e "$ROOT_DIR/.git" ]; then
+	# We are a git checkout
+	if [ -n "`git status --porcelain --untracked-files=no`" ]; then
+		MODIFIED="M"
+	fi
+	HASH=`git rev-parse --short=8 HEAD`
+	BRANCH="`git rev-parse --abbrev-ref HEAD | sed 's@^master$@@'`"
+	TAG="`git describe --tags --exact-match HEAD 2>/dev/null`"
+	ISO_DATE="`git log -1 --format=%cd --date=short`"
+	VERSION=$(( (`git log -1 --format=%ct` - 946684800) / 86400 ))
+	DISPLAY_VERSION="v${VERSION}"
+	if [ -n "$TAG" ]; then
+		BRANCH=""
+		DISPLAY_VERSION="${TAG}"
+	fi
 elif [ -f "$ROOT_DIR/.rev" ]; then
 	# We are an exported source bundle
 	cat $ROOT_DIR/.rev
