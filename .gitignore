@@ -1,0 +1,36 @@
+# Local and generated build files
+Makefile.local
+Makefile.fordist
+Makefile_gfx.dep
+custom_tags.txt
+parsetab.py
+.nmlcache/
+
+# Build output
+ogfx-trains*
+*.grf
+*.nfo
+*.md5
+*.scm
+docs/readme.txt
+
+# Editor backups, patches and leftovers
+*.orig
+*.bak
+*.log
+*.rej
+*.diff
+*.patch
+*.blend?
+*.blend??
+*~
+*.exr
+0000.png
+
+# Mac and Windows files
+.DS_Store
+Thumbs.db
+*Zone.Identifier
+
+# Sources cloned from ogfx-train-renders
+/sprite_source/blender*
