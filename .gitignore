@@ -7,7 +7,8 @@ parsetab.py
 .nmlcache/
 
 # Build output
-ogfx-trains*
+ogfx-trains-*
+*.nml
 *.grf
 *.nfo
 *.md5
