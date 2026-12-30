@@ -26,7 +26,7 @@ MU_8SPRITES_32BPP(tank_wagon_default_arctic, "tank", "src/gfx/tank/rail_oil_temp
 MU_8SPRITES_32BPP(tank_wagon_cement, "tank", "src/gfx/tank/rail_cement_temperate.png", tmpl_railwagon42, 0, 0) // 8 views needed
 
 // COLA
-SPRITEGROUP_2STAGES_NOLOADING_32BPP(tank_wagon_cola, "tank_cola_empty", "tank_cola", "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png", tmpl_short_railwagon42, 0, 220, 0, 240)
+SPRITEGROUP_2STAGES_NOLOADING_32BPP(tank_wagon_cola, "tank_cola_empty", "tank_cola", "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png", tmpl_railwagon42, 0, 275, 0, 300)
 
 // FZDR
 SPRITEGROUP_2STAGES_NOLOADING_32BPP(tank_wagon_fizzy, "tank_fizzy_drink_empty", "tank_fizzy_drink", "src/gfx/tank/rail_oil_temperate.png", "src/gfx/tank/rail_oil_temperate.png", tmpl_railwagon42, 0, 0, 0, 0)
@@ -69,6 +69,7 @@ switch(FEAT_TRAINS, SELF, tank_wagon_switch, cargo_type_in_veh) {
     PETR: tank_wagon_fueloil_switch_gui;
     RFPR: tank_wagon_refineryproducts_switch_gui;
     WATR: tank_wagon_water_switch_gui;
+    LUBR: tank_wagon_refineryproducts_switch_gui;
     tank_wagon_default_climate_switch;
 }
 

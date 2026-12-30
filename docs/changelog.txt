@@ -1,3 +1,16 @@
+Version 0.3.1
+-------------
+- Change: Allow refitting of bulk wagons to Waste, but using the default coal art
+- Change: Set "Use Tenders" to off by default
+- Change: Added monolev equivalents for the expanded rail wagons (flatbed, bulk, and tank)
+- Change: Added LUBR and LMBR cargo support using woodproducts and refinery product sprites for default industries plus
+- Change: No longer using "rendered" graphics; reverted all graphics to 1x pixel sprites
+- Change: Sprite sheets and sprite sizes standardised and the sprite selection code simplified to match
+- Fix: Changed all monolev sprites and reset them to 8/8 length to fix misalignment
+- Fix: moved the monolev art up one pixel and extended art
+
+
+
 Version 0.3.0
 -------------
 - Feature: Allow to select engines by railtypes, i.e. rail, monorail and maglev separately (issue #3182)

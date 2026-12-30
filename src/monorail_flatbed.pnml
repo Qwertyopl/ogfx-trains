@@ -21,7 +21,7 @@
 // default: container
 SPRITEGROUP_2STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_container,
     "mono_flatbed_nocc", "mono_flatbed_container",
-    "src/gfx/flatbed/rail_flatbed_container_temperate.png", "src/gfx/flatbed/rail_flatbed_container_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_container_temperate.png", "src/gfx/flatbed/monolev_flatbed_container_temperate.png",
     tmpl_railwagon42, 0, 8, 126, 8)
 
 // BATT
@@ -30,7 +30,7 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_battery,
     "mono_flatbed_batteries_stage2", "mono_flatbed_batteries_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 380, 0, 380, 0, 400, 0, 400)
+    tmpl_railwagon42, 0, 475, 0, 475, 0, 500, 0, 500)
 
 // BUBL
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_bubbles,
@@ -38,19 +38,19 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_bubbles,
     "mono_flatbed_bubbles_stage2", "mono_flatbed_bubbles_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 60, 0, 60, 0, 80, 0, 80)
+    tmpl_railwagon42, 0, 75, 0, 75, 0, 100, 0, 100)
 
 // ENSP (vehicles)
 SPRITEGROUP_3STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_engineeringsupplies_vehicle1,
     "mono_flatbed", "mono_flatbed_vehicles_stage1",
     "mono_flatbed_vehicles_full",
-    "src/gfx/flatbed/ensp/rail_flatbed_ensp_empty_wagoncc1.png", "src/gfx/flatbed/ensp/rail_flatbed_ensp_empty_wagoncc1.png",
-    "src/gfx/flatbed/ensp/rail_flatbed_ensp_vehicles_wagoncc1a.png",
+    "src/gfx/flatbed/ensp/monolev_flatbed_ensp_empty_wagoncc1.png", "src/gfx/flatbed/ensp/monolev_flatbed_ensp_empty_wagoncc1.png",
+    "src/gfx/flatbed/ensp/monolev_flatbed_ensp_vehicles_wagoncc1a.png",
     tmpl_railwagon8_normal, 0, 0, 0, 0, 0, 0)
 
 SPRITEGROUP_2STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_engineeringsupplies_vehicle2,
     "mono_flatbed", "mono_flatbed_vehicles3_full",
-    "src/gfx/flatbed/ensp/rail_flatbed_ensp_empty_wagoncc1.png", "src/gfx/flatbed/ensp/rail_flatbed_ensp_vehicles_wagoncc1b.png",
+    "src/gfx/flatbed/ensp/monolev_flatbed_ensp_empty_wagoncc1.png", "src/gfx/flatbed/ensp/monolev_flatbed_ensp_vehicles_wagoncc1b.png",
     tmpl_railwagon8_normal, 0, 0, 0, 0)
 
 // FMSP: see VEHI
@@ -61,99 +61,99 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_fizzy,
     "mono_flatbed_fizzy_drink_stage2", "mono_flatbed_fizzy_drink_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 340, 0, 340, 0, 360, 0, 360)
+    tmpl_railwagon42, 0, 425, 0, 425, 0, 450, 0, 450)
 
 // GOOD (container)
 SPRITEGROUP_2STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_goods,
     "mono_flatbed_nocc", "mono_flatbed_container",
-    "src/gfx/flatbed/container/rail_flatbed_container_empty_NoWagonCC_2.png", "src/gfx/flatbed/container/rail_flatbed_container_full_NoWagonCC_2a.png",
+    "src/gfx/flatbed/container/monolev_flatbed_container_empty_NoWagonCC_2.png", "src/gfx/flatbed/container/monolev_flatbed_container_full_NoWagonCC_2a.png",
     tmpl_railwagon42, 0, 0, 0, 0)
 
 // PAPR
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_paper,
     "mono_flatbed_retainers", "mono_flatbed_paper_stage1",
     "mono_flatbed_paper_stage2", "mono_flatbed_paper_full",
-    "src/gfx/arctic_monolev.png", "src/gfx/arctic_monolev.png",
-    "src/gfx/arctic_monolev.png", "src/gfx/arctic_monolev.png",
-    tmpl_short_railwagon42, 0, 320, 0, 320, 0, 340, 0, 340)
+    "src/gfx/flatbed/monolev_flatbed_paper_temperate.png", "src/gfx/flatbed/monolev_flatbed_paper_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_paper_temperate.png", "src/gfx/flatbed/monolev_flatbed_paper_temperate.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 126, 0, 126, 0)
 
 // RFPR (barrels)
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_refineryproducts,
     "mono_flatbed_sides", "mono_flatbed_refinery_stage1",
     "mono_flatbed_refinery_stage2", "mono_flatbed_refinery_full",
-    "src/gfx/flatbed/rail_flatbed_refineryproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_refineryproducts_temperate.png",
-    "src/gfx/flatbed/rail_flatbed_refineryproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_refineryproducts_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_refineryproducts_temperate.png", "src/gfx/flatbed/monolev_flatbed_refineryproducts_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_refineryproducts_temperate.png", "src/gfx/flatbed/monolev_flatbed_refineryproducts_temperate.png",
     tmpl_railwagon42, 0, 10, 0, 10, 126, 10, 126, 10)
 
 // PETR (barrels)
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_fueloil,
     "mono_flatbed_sides", "mono_flatbed_oil_stage1",
     "mono_flatbed_oil_stage2", "mono_flatbed_oil_full",
-    "src/gfx/flatbed/rail_flatbed_fueloil_temperate.png", "src/gfx/flatbed/rail_flatbed_fueloil_temperate.png",
-    "src/gfx/flatbed/rail_flatbed_fueloil_temperate.png", "src/gfx/flatbed/rail_flatbed_fueloil_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_fueloil_temperate.png", "src/gfx/flatbed/monolev_flatbed_fueloil_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_fueloil_temperate.png", "src/gfx/flatbed/monolev_flatbed_fueloil_temperate.png",
     tmpl_railwagon42, 0, 0, 0, 0, 126, 0, 126, 0)
 
 // STEL
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_steel_rolls1,
     "mono_flatbed_retainers", "mono_flatbed_steel_stage1",
     "mono_flatbed_steel_stage2", "mono_flatbed_steel_full",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    tmpl_short_railwagon42, 0, 320, 0, 320, 0, 340, 0, 340)
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a1.png",
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1b1.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_steel_rolls2,
     "mono_flatbed_retainers", "mono_flatbed_steel2_stage1",
     "mono_flatbed_steel2_stage2", "mono_flatbed_steel2_full",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    tmpl_short_railwagon42, 0, 320, 0, 320, 0, 340, 0, 340)
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a2.png",
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a2.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1b2.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 // COPR
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_copper_rolls1,
     "mono_flatbed_retainers", "mono_flatbed_copper1_stage1",
     "mono_flatbed_copper1_stage2", "mono_flatbed_copper1_full",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    tmpl_short_railwagon42, 0, 320, 0, 320, 0, 340, 0, 340)
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a1.png",
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1b1.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_copper_rolls2,
     "mono_flatbed_retainers", "mono_flatbed_copper2_stage1",
     "mono_flatbed_copper2_stage2", "mono_flatbed_copper2_full",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    tmpl_short_railwagon42, 0, 320, 0, 320, 0, 340, 0, 340)
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a2.png",
+    "src/gfx/flatbed/steel/monolev_SteelFlatbeds1a2.png", "src/gfx/flatbed/steel/monolev_SteelFlatbeds1b2.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 // VEHI (vehicles)
 
 SPRITEGROUP_3STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_vehicles,
     "mono_flatbed", "mono_flatbed_vehicles2_stage1",
     "mono_flatbed_vehicles2_full",
-    "src/gfx/flatbed/rail_flatbed_vehicles_temperate.png", "src/gfx/flatbed/rail_flatbed_vehicles_temperate.png",
-    "src/gfx/flatbed/rail_flatbed_vehicles_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_vehicles_temperate.png", "src/gfx/flatbed/monolev_flatbed_vehicles_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_vehicles_temperate.png",
     tmpl_railwagon42, 0, 7, 0, 7, 126, 7)
 
 // WDPR
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_woodproducts,
     "mono_flatbed_retainers", "mono_flatbed_timber_stage1",
     "mono_flatbed_timber_stage2", "mono_flatbed_timber_full",
-    "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png",
-    "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png",
-    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
+    "src/gfx/flatbed/monolev_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/monolev_flatbed_woodproducts_temperate.png",
+    "src/gfx/flatbed/monolev_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/monolev_flatbed_woodproducts_temperate.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 126, 0, 126, 0)
 
 // WOOD
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_wood_temerate,
     "mono_flatbed_retainers", "mono_flatbed_wood_stage1",
     "mono_flatbed_wood_stage2", "mono_flatbed_wood_full",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    "src/gfx/temperate_monolev.png", "src/gfx/temperate_monolev.png",
-    tmpl_short_railwagon42, 0, 280, 0, 280, 0, 300, 0, 300)
+    "src/gfx/flatbed/wood/monolev_WoodFlatbeds1.png", "src/gfx/flatbed/wood/monolev_WoodFlatbeds1a.png",
+    "src/gfx/flatbed/wood/monolev_WoodFlatbeds1b.png", "src/gfx/flatbed/wood/monolev_WoodFlatbeds1c.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(monorail_flatbed_wagon_wood_tropical,
     "mono_flatbed_retainers", "mono_flatbed_wood_stage1",
     "mono_flatbed_wood_stage2", "mono_flatbed_wood_full",
-    "src/gfx/tropic_monolev.png", "src/gfx/tropic_monolev.png",
-    "src/gfx/tropic_monolev.png", "src/gfx/tropic_monolev.png",
-    tmpl_short_railwagon42, 0, 200, 0, 200, 0, 220, 0, 220)
+    "src/gfx/flatbed/wood/monolev_WoodFlatbeds1.png", "src/gfx/flatbed/wood/monolev_WoodFlatbeds1a.png",
+    "src/gfx/flatbed/wood/monolev_WoodFlatbeds1b.png", "src/gfx/flatbed/wood/monolev_WoodFlatbeds1c.png",
+    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
 
 switch(FEAT_TRAINS, SELF, monorail_flatbed_wood_climate_switch, climate) {
     CLIMATE_TROPIC: monorail_flatbed_wagon_wood_tropical_switch_gui;
@@ -190,6 +190,8 @@ switch (FEAT_TRAINS, SELF, monorail_flatbed_wagon_switch, cargo_type_in_veh) {
     VEHI: monorail_flatbed_wagon_vehicles_switch_gui;
     WDPR: monorail_flatbed_wagon_woodproducts_switch_gui;
     WOOD: monorail_flatbed_wood_climate_switch;
+    LMBR: monorail_flatbed_wagon_woodproducts_switch_gui;
+    LUBR: monorail_flatbed_wagon_refineryproducts_switch_gui;
     monorail_flatbed_wagon_container_switch_gui;
 }
 

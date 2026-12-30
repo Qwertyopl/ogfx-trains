@@ -12,7 +12,7 @@
  */
 
 ENGINE_GRAPHICS_GROUP(lev2, default, tmpl_engine_42(0, 0),  "src/gfx/engines/maglev_lev2_88.png")
-ENGINE_GRAPHICS_GROUP(lev2_depot, default, tmpl_engine_88(176, 0), "src/gfx/engines/maglev_lev2_88.png")
+ENGINE_GRAPHICS_GROUP(lev2_depot, default, tmpl_engine_88(256, 0), "src/gfx/engines/maglev_lev2_88.png")
 
 switch(FEAT_TRAINS, SELF, lev2_indepot_switch, vehicle_is_in_depot) {
     1: lev2_depot_default_group;

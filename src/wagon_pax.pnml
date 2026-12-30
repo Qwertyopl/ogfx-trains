@@ -68,14 +68,14 @@ WAGON_BULK_32BPP(passenger_wagon_toyland,
     "passenger_early",
     "passenger_early_loading",
     "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 0, 0, 0) // 8 views needed for 32bpp
+    tmpl_railwagon42, 0, 0, 0, 0) // 8 views needed for 32bpp
 
 WAGON_BULK_32BPP(passenger_wagon_toyland,
     modern,
     "passenger",
     "passenger_loading",
     "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 0, 0, 0) // 8 views needed for 32bpp
+    tmpl_railwagon42, 0, 0, 0, 0) // 8 views needed for 32bpp
 
 WAGON_YEARSWITCH_LOADING_32BPP(rail_modern_year, passenger_wagon_toyland, early, modern)
 

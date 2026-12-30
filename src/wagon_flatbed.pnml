@@ -30,7 +30,7 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_battery,
     "flatbed_batteries_stage2", "flatbed_batteries_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 380, 0, 380, 0, 400, 0, 400)
+    tmpl_railwagon42, 0, 475, 0, 475, 0, 500, 0, 500)
 
 // BUBL
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_bubbles,
@@ -38,7 +38,7 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_bubbles,
     "flatbed_bubbles_stage2", "flatbed_bubbles_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 60, 0, 60, 0, 80, 0, 80)
+    tmpl_railwagon42, 0, 75, 0, 75, 0, 100, 0, 100)
 
 // ENSP (vehicles)
 SPRITEGROUP_3STAGES_NOLOADING_32BPP(flatbed_wagon_engineeringsupplies_vehicle1,
@@ -61,7 +61,7 @@ SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_fizzy,
     "flatbed_fizzy_drink_stage2", "flatbed_fizzy_drink_full",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
     "src/gfx/toyland_railwagons.png", "src/gfx/toyland_railwagons.png",
-    tmpl_short_railwagon42, 0, 340, 0, 340, 0, 360, 0, 360)
+    tmpl_railwagon42, 0, 425, 0, 425, 0, 450, 0, 450)
 
 // GOOD (container)
 SPRITEGROUP_2STAGES_NOLOADING_32BPP(flatbed_wagon_goods,
@@ -134,11 +134,11 @@ SPRITEGROUP_3STAGES_NOLOADING_32BPP(flatbed_wagon_vehicles,
 
 // WDPR
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_woodproducts,
-    "flatbed_retainers", "flatbed_timber_stage1",
-    "flatbed_timber_stage2", "flatbed_timber_full",
+    "flatbed_retainers", "flatbed_wood_stage1",
+    "flatbed_wood_stage2", "flatbed_wood_full",
     "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png",
     "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png", "src/gfx/flatbed/rail_flatbed_woodproducts_temperate.png",
-    tmpl_railwagon42, 0, 0, 0, 0, 0, 0, 0, 0)
+    tmpl_railwagon42, 0, 0, 0, 0, 126, 0, 126, 0)
 
 // WOOD
 SPRITEGROUP_4STAGES_NOLOADING_32BPP(flatbed_wagon_wood,
@@ -198,7 +198,10 @@ switch (FEAT_TRAINS, SELF, flatbed_wagon_switch, cargo_type_in_veh) {
     VEHI: flatbed_wagon_vehicles_switch_gui;
     WDPR: flatbed_wagon_woodproducts_switch_gui;
     WOOD: flatbed_wagon_wood_switch_gui;
+    LMBR: flatbed_wagon_woodproducts_switch_gui;
+    LUBR: flatbed_wagon_refineryproducts_switch_gui;
     flatbed_wagon_container_switch_gui;
+    
 }
 
 switch (FEAT_TRAINS, SELF, flatbed_wagon_cb_capacity_switch, cargo_type_in_veh) {
@@ -210,6 +213,7 @@ switch (FEAT_TRAINS, SELF, flatbed_wagon_cb_capacity_switch, cargo_type_in_veh) 
     PAPR: return 20;
     PETR: return 12;
     RFPR: return 12;
+    LUBR: return 12;
     STEL: return 20;
     VEHI: return 15;
     return 30;

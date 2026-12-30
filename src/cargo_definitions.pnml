@@ -40,7 +40,8 @@ cargotable {                        // Cargos needed for special refit orders.
     DIAM, BEER, BDMT, CERA,
     FISH, GLAS, POTA, RCYC,
     SCMT, TOUR, GEAR, FUEL,
-    TWOD, WSTE, JAVA, YETI
+    TWOD, WSTE, JAVA, YETI,
+    LMBR, LUBR,
 }
 
 /*
@@ -50,18 +51,18 @@ cargotable {                        // Cargos needed for special refit orders.
 
         cargo_allow_refit:              [PASS, COAL, MAIL, OIL_, LVST, GOOD, GRAI, WOOD, IORE, STEL, VALU, PAPR, WHEA, \
                                          FOOD, GOLD, RUBR, FRUT, MAIZ, CORE, WATR, DIAM, SUGR, TOYS, BATT, SWET, TOFF, \
-                                         COLA, CTCD, BUBL, PLST, FZDR, \
+                                         COLA, CTCD, BUBL, PLST, FZDR, WSTE, \
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA, YETI, URAN, \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, YETI]; \
         cargo_disallow_refit:           [PASS, COAL, MAIL, OIL_, LVST, GOOD, GRAI, WOOD, IORE, STEL, VALU, PAPR, WHEA, \
                                          FOOD, GOLD, RUBR, FRUT, MAIZ, CORE, WATR, DIAM, SUGR, TOYS, BATT, SWET, TOFF, \
                                          COLA, CTCD, BUBL, PLST, FZDR, \
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA, YETI, URAN, \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE];
+                                         GEAR, FUEL, RSGR, SCRP, TWOD];
 */
 
 
@@ -82,7 +83,7 @@ cargotable {                        // Cargos needed for special refit orders.
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP,       VEHI, WDPR, WOOL, JAVA, URAN, \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, LMBR, LUBR]; \
         default_cargo_type:             PASS; \
         refit_cost:                     0; // Refit is free.
 
@@ -102,7 +103,7 @@ cargotable {                        // Cargos needed for special refit orders.
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA, YETI, URAN, \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, LMBR, LUBR]; \
         default_cargo_type:             MAIL; \
         refit_cost:                     0; // Refit is free.
 
@@ -124,7 +125,7 @@ cargotable {                        // Cargos needed for special refit orders.
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA, YETI, URAN, \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, LMBR, LUBR]; \
         default_cargo_type:             VALU; \
         refit_cost:                     0; // Refit is free.
 
@@ -217,14 +218,14 @@ switch (FEAT_CURRENT, SELF, bulk_refit_cost_switch, cargo_type_in_veh) {
         non_refittable_cargo_classes:    bitmask(CC_PASSENGERS, CC_MAIL, CC_ARMOURED, CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS); \
         cargo_allow_refit:              [AORE, CERE, CLAY, CMNT, COAL, CORE, CTCD, FERT, FICR, FRUT, FRVG, GRAI, GRVL, \
                                          IORE, LIME, MAIZ, OLSD, RCYC, RSGR, RUBR, SAND, SCMT, SCRP, SGBT, SGCN, SUGR, \
-                                         TOFF, WDPR, WHEA, URAN]; \
+                                         TOFF, WDPR, WHEA, URAN, WSTE]; \
         cargo_disallow_refit:           [PASS,       MAIL, OIL_, LVST, GOOD,       WOOD,       STEL, VALU, PAPR,       \
                                          FOOD, GOLD,                         WATR, DIAM,       TOYS, BATT, SWET,       \
                                          COLA,       BUBL, PLST, FZDR, \
                                                BEER, BDMT, BRCK, CERA,                   COPR, DYES, ENSP,             \
                                          FISH, FMSP,       GLAS,             MILK, MNSP,       PETR, PLAS, POTA,       \
                                          RFPR,                         SULP, TOUR, VEHI,       WOOL, JAVA, YETI, \
-                                         GEAR, FUEL,             TWOD, WSTE]; \
+                                         GEAR, FUEL,             TWOD, LMBR, LUBR]; \
         default_cargo_type:             COAL;
 
 #define REFIT_GRAPHICS_BULK \
@@ -304,7 +305,8 @@ switch (FEAT_CURRENT, SELF, flatbed_refit_cost_switch, cargo_type_in_veh) {
         refittable_cargo_classes:        bitmask(CC_PIECE_GOODS, CC_EXPRESS); \
         non_refittable_cargo_classes:    bitmask(CC_PASSENGERS, CC_REFRIGERATED); \
         cargo_allow_refit:              [BATT, BDMT, BRCK, BUBL, COPR, DYES, ENSP, FERT, FMSP, FZDR, GLAS, GOOD, MNSP, \
-                                         PAPR, PETR, PLAS, PLST, RFPR, STEL, SWET, TWOD, VEHI, WDPR, WOOD, JAVA, YETI]; \
+                                         PAPR, PETR, PLAS, PLST, RFPR, STEL, SWET, TWOD, VEHI, WDPR, WOOD, JAVA, YETI, \
+                                         LMBR, LUBR]; \
         cargo_disallow_refit:           [PASS, COAL, MAIL, OIL_, LVST,       GRAI,       IORE,       VALU, WHEA, \
                                          FOOD, GOLD, RUBR, FRUT, MAIZ, CORE, WATR, DIAM, SUGR, TOYS,             TOFF, \
                                          COLA, CTCD,             \
@@ -336,7 +338,7 @@ switch (FEAT_CURRENT, SELF, flatbed_refit_cost_switch, cargo_type_in_veh) {
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME, MILK, MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA,\
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, URAN, YETI]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, URAN, YETI, LMBR, LUBR]; \
         default_cargo_type:             LVST;
 
 
@@ -364,7 +366,7 @@ switch (FEAT_CURRENT, SELF, piecegoods_refit_cost_switch, 1) {
                                          AORE,       BDMT, BRCK, CERA, CERE, CLAY, CMNT,                   FERT, FICR, \
                                          FISH,             GLAS, GRVL, LIME, MILK,       OLSD, PETR,       POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI,             \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN, LMBR, LUBR]; \
         default_cargo_type:             GOOD;
 
 #define REFIT_GRAPHICS_PIECE_GOODS \
@@ -390,7 +392,7 @@ switch (FEAT_CURRENT, SELF, refrigerated_refit_cost_switch, 1) {
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES, ENSP, FERT, FICR, \
                                          FMSP,       GLAS, GRVL, LIME,       MNSP, OLSD, PETR, PLAS, POTA, RCYC, \
                                          RFPR, SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA,\
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN, LMBR, LUBR]; \
         default_cargo_type:             FOOD;
 
 #define REFIT_GRAPHICS_REFRIGERATED \
@@ -446,14 +448,15 @@ switch (FEAT_CURRENT, SELF, tank_refit_cost_switch, cargo_type_in_veh) {
 #define REFIT_PROPERTIES_TANK \
         refittable_cargo_classes:        bitmask(CC_LIQUID); \
         non_refittable_cargo_classes:    bitmask(CC_PASSENGERS, CC_MAIL, CC_ARMOURED); \
-        cargo_allow_refit:              [BEER, CMNT, COLA, DYES, FZDR, MILK, OIL_, PETR, PLAS, PLST, RFPR, RUBR, WATR]; \
+        cargo_allow_refit:              [BEER, CMNT, COLA, DYES, FZDR, MILK, OIL_, PETR, PLAS, PLST, RFPR, RUBR, WATR, \
+                                         LUBR]; \
         cargo_disallow_refit:           [PASS, COAL, MAIL,       LVST, GOOD, GRAI, WOOD, IORE, STEL, VALU, PAPR, WHEA, \
                                          FOOD, GOLD,       FRUT, MAIZ, CORE,       DIAM, SUGR, TOYS, BATT, SWET, TOFF, \
-                                               CTCD, BUBL,             \
+                                               CTCD, BUBL,       \
                                          AORE,       BDMT, BRCK, CERA, CERE, CLAY,       COPR,       ENSP, FERT, FICR, \
                                          FISH, FMSP, FRVG, GLAS, GRVL, LIME,       MNSP, OLSD,             POTA, RCYC, \
                                                SAND, SCMT, SGBT, SGCN, SULP, TOUR, VEHI, WDPR, WOOL, JAVA,\
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN]; \
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN, LMBR]; \
         default_cargo_type:             OIL_;
 
 #define REFIT_GRAPHICS_TANK \
@@ -475,4 +478,4 @@ switch (FEAT_CURRENT, SELF, tank_refit_cost_switch, cargo_type_in_veh) {
                                          AORE, BEER, BDMT, BRCK, CERA, CERE, CLAY, CMNT, COPR, DYES,       FERT, FICR, \
                                                FMSP,       GLAS, GRVL, LIME,             OLSD, PETR, PLAS, POTA, RCYC, \
                                                SAND, SCMT, SGBT, SGCN, SULP,       VEHI, WDPR,       \
-                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN];
+                                         GEAR, FUEL, RSGR, SCRP, TWOD, WSTE, YETI, URAN, LMBR, LUBR];

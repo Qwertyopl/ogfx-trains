@@ -14,7 +14,7 @@
 ENGINE_GRAPHICS_GROUP_32BPP(sh30, "sh30", default,
     "src/gfx/engines/temperate_SH30_SH40_88.png",
     tmpl_engine8_42, 0, 0,
-    tmpl_engine_88, 176, 0)
+    tmpl_engine_88, 256, 0)
 
 item(FEAT_TRAINS, sh30, 23) {
     property {

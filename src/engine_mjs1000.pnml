@@ -14,12 +14,12 @@
 ENGINE_GRAPHICS_GROUP_32BPP(mjs1000, "mjs1000", default,
     "src/gfx/engines/arctic_MJS1000.png",
     tmpl_engine_88, 0, 0,
-    tmpl_engine_88, 176, 0)
+    tmpl_engine_88, 256, 0)
 
 ENGINE_GRAPHICS_GROUP_32BPP(mjs1000, "mjs1000", tropical,
     "src/gfx/engines/tropical_MJS1000_88.png",
     tmpl_engine_88, 0, 0,
-    tmpl_engine_88, 176, 0)// it's actually unsymmetric and should get changed sprites
+    tmpl_engine_88, 256, 0)// it's actually unsymmetric and should get changed sprites
 
 ENGINE_GRAPHICS_TROPICAL_SWITCH_32BPP(mjs1000)
 

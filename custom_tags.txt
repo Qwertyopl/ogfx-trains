@@ -1,0 +1,6 @@
+VERSION        :
+VERSION_STRING :
+TITLE          :OpenGFX+ Trains 
+FILENAME       :ogfx-trains.grf
+REPO_HASH      :
+NEWGRF_VERSION :
