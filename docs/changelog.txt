@@ -1,4 +1,4 @@
-Version 0.3.1
+Version 0.3.1 - forked from ogfx-trains by Qwertyopl
 -------------
 - Change: Allow refitting of bulk wagons to Waste, but using the default coal art
 - Change: Set "Use Tenders" to off by default

@@ -21,6 +21,9 @@ SHELL := /bin/bash
 # Definition of the grfs
 REPO_NAME           ?= My NewGRF
 
+# GRF ID as defined in header.pnml
+GRF_ID ?= $(shell sed -n 's/^[[:space:]]*grfid[[:space:]]*:[[:space:]]*"\(.*\)";.*/\1/p' src/header.pnml | tr -d '\r\n' | od -An -tx1 | tr -d ' \n' | tr a-f A-F)
+
 # This is the filename part common to the grf file, main source file and the tar name
 BASE_FILENAME       ?= mynewgrf
 

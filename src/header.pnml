@@ -6,7 +6,7 @@
  */
 
 grf {
-    grfid : "OG+1";
+    grfid : "QWT1";
     name : string(STR_GRF_NAME);
     desc : string(STR_GRF_DESCRIPTION);
     url : string(STR_GRF_URL);

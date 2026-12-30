@@ -21,6 +21,10 @@ Contents:
 1 About
 -------
 
+This is a modified version of OpenGFX+ Trains with fixes made to the 
+graphics. Additionally the monolev wagon roster has been expanded 
+to match the expanded rail wagons.
+
 OpenGFX+ Trains enhances the rolling stock for rail, e-rail, monorail and
 maglev in a design matching OpenGFX style.
 
@@ -94,8 +98,8 @@ Purchase and running costs can be configured:
 	to match in the following order (last set wins):
 
 	- NARS2 (North American Renewal Trainset, grfID 44440302)
-	- UKRS2 (UK Renewal Trainset (grfID 44440111)
-	- Tropical Refurbishment Set (grfID 44444040
+	- UKRS2 (UK Renewal Trainset (grfID 44440111))
+	- Tropical Refurbishment Set (grfID 44444040)
 	- 2cc Trainset v2 (grfID 27711003)
 	- Japanese Trainset v2 (grfID 535A0D00)
 	- Swedish Trains (grfID 41490006)
@@ -239,10 +243,10 @@ Authors:
         Railtype table:         Based on Jasper Vries' (Foobar's) code from DutchTrainset
 
 Graphics:
-    Toyland rail wagons:        molace
-    Temperate rail wagons:      DanMacK, Uzurpator, Zephyris, molace
-    Tropical rail wagons:       DanMacK, Uzurpator, Zephyris, molace
-    Arctic rail wagons:         DanMacK, Uzurpator, Zephyris, molace
+    Toyland rail wagons:        molace, Qwertyopl
+    Temperate rail wagons:      DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
+    Tropical rail wagons:       DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
+    Arctic rail wagons:         DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
 
     32bpp models & renders:     Xotic750
 
