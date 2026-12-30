@@ -21,6 +21,10 @@ SHELL := /bin/bash
 # Definition of the grfs
 REPO_NAME           ?= My NewGRF
 
+#Define the version
+REPO_VERSION_STRING ?= 0.3.1
+REPO_TAGS           ?= 0.3.1
+
 # GRF ID as defined in header.pnml
 GRF_ID ?= $(shell sed -n 's/^[[:space:]]*grfid[[:space:]]*:[[:space:]]*"\(.*\)";.*/\1/p' src/header.pnml | tr -d '\r\n' | od -An -tx1 | tr -d ' \n' | tr a-f A-F)
 
