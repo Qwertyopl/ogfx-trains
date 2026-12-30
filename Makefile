@@ -52,7 +52,7 @@ SCRIPT_DIR          ?= scripts
 ##################################################################
 
 # Define the filenames of the grf and nml file. They must be in the main directoy
-GRF_FILE            ?= $(BASE_FILENAME).grf
+GRF_FILE            ?= $(BASE_FILENAME)-$(REPO_TAGS).grf
 NML_FILE            ?= $(BASE_FILENAME).nml
 # uncomment MAIN_SRC_FILE if you do not want any preprocessing to happen to your source file
 MAIN_SRC_FILE       ?= $(BASE_FILENAME).pnml
@@ -276,7 +276,7 @@ clean::
 # target 'grf' which builds the grf from the nml
 ################################################################
 
-$(BASE_FILENAME).grf: $(GENERATE_GFX) $(GENERATE_NML) $(GENERATE_LNG)
+$(GRF_FILE): $(GENERATE_GFX) $(GENERATE_NML) $(GENERATE_LNG)
 	$(_E) "[NML] $(GRF_FILE)"
 ifeq ($(NML),)
 	$(_E) "No NML compiler found!"
