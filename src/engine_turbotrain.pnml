@@ -16,19 +16,23 @@
  * Livery override for passenger and mail wagons
  */
 
-MU_8SPRITES_32BPP (turbotrain_engine,
+MU_8SPRITES_REVERSAL (turbotrain_engine,
+    "turbotrain",
     "src/gfx/mus/turbotrain/TurboTrainLiveryOverride.png",
     tmpl_railwagon8_normal, 0, 0)
 
-MU_8SPRITES_32BPP (turbotrain_passenger,
+MU_8SPRITES_REVERSAL (turbotrain_passenger,
+    "turbotrain_passenger",
     "src/gfx/mus/turbotrain/TurboTrainLiveryOverride.png",
     tmpl_railwagon8_normal, 0, 26)
 
-MU_8SPRITES_32BPP (turbotrain_mail,
+MU_8SPRITES_REVERSAL (turbotrain_mail,
+    "turbotrain_mail",
     "src/gfx/mus/turbotrain/TurboTrainLiveryOverride.png",
     tmpl_railwagon8_normal, 0, 52)
 
-MU_8SPRITES_32BPP (turbotrain_valuables,
+MU_8SPRITES_REVERSAL (turbotrain_valuables,
+    "turbotrain_valuables"
     "src/gfx/mus/turbotrain/TurboTrainLiveryOverride.png",
     tmpl_railwagon8_normal, 0, 78)
 
