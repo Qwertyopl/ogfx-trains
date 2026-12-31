@@ -298,10 +298,8 @@ this project.
 5.1 Obtaining the source
 ------------------------
 
-The source code can be obtained from the #openttdcoop DevZone at
-http://dev.openttdcoop.org/projects/ogfx-trains or via anonymous
-mercurial checkout
-hg clone http://hg.openttdcoop.org/ogfx-trains
+The source code can be obtained from:
+https://github.com/Qwertyopl/ogfx-trains
 
 5.2 Requirements
 ----------------
