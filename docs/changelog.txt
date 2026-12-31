@@ -7,7 +7,8 @@ Version 0.3.1 - forked from ogfx-trains by Qwertyopl
 - Change: No longer using "rendered" graphics; reverted all graphics to 1x pixel sprites
 - Change: Sprite sheets and sprite sizes standardised and the sprite selection code simplified to match
 - Fix: Changed all monolev sprites and reset them to 8/8 length to fix misalignment
-- Fix: moved the monolev art up one pixel and extended art
+- Fix: Moved the monolev art up one pixel and extended art
+- Fix: Moved the sprite offset for rail wagons down 1 pixel on the horizontal to match rail engines
 
 
 

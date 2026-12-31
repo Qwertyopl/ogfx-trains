@@ -243,10 +243,10 @@ Authors:
         Railtype table:         Based on Jasper Vries' (Foobar's) code from DutchTrainset
 
 Graphics:
-    Toyland rail wagons:        molace, Qwertyopl
-    Temperate rail wagons:      DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
-    Tropical rail wagons:       DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
-    Arctic rail wagons:         DanMacK, Uzurpator, Zephyris, molace, Qwertyopl
+    Toyland rail wagons:        molace
+    Temperate rail wagons:      DanMacK, Uzurpator, Zephyris, molace
+    Tropical rail wagons:       DanMacK, Uzurpator, Zephyris, molace
+    Arctic rail wagons:         DanMacK, Uzurpator, Zephyris, molace
 
     32bpp models & renders:     Xotic750
 
@@ -255,6 +255,9 @@ Graphics:
         Flatbed wagon ENSP      Zephyris
     Cargo sprites:
         ENSP, FMSP, VEHI:       andythenorth
+
+    Monolev wagons:	        Qwertyopl
+    Monolev engine tweaks:      Qwertyopl
 
 Translations:
     Afrikaans:                  te_lanus
