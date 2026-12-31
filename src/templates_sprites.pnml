@@ -44,14 +44,14 @@ template tmpl_railwagon8_normal(x,y) {
 
 // wagons with 8 sprites, normal height and reversed)
 template tmpl_railwagon8_normal_reversed(x,y) {
-    [128+x, y,  8,24,   -3, -13]
-    [144+x, y, 22,17,  -14,  -8]
-    [176+x, y, 32,17,  -16, -12]
-    [224+x, y, 22,17,   -6,  -8]
     [  0+x, y,  8,24,   -3, -13]
     [ 16+x, y, 22,17,  -14,  -8]
     [ 48+x, y, 32,17,  -16, -12]
     [ 96+x, y, 22,17,   -6,  -8]
+    [128+x, y,  8,24,   -3, -13]
+    [144+x, y, 22,17,  -14,  -8]
+    [176+x, y, 32,17,  -16, -12]
+    [224+x, y, 22,17,   -6,  -8]
 
 }
 
